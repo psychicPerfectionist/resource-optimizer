@@ -14,9 +14,6 @@ NP-hard. The project implements and compares three ways of solving it:
 | Branch & Bound (best-first) | Exact, with pruning | O(2ⁿ) worst case, far less in practice | O(2ⁿ) worst case |
 | Greedy (value/cost ratio) | Heuristic | O(n log n) | O(n) |
 
-Every data structure and algorithm is hand-written in TypeScript — no algorithm
-libraries.
-
 ## How it works
 
 1. **Build a dependency graph** from each task's `dependsOn` list (directed graph,
